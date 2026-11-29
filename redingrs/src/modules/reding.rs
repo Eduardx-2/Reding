@@ -76,7 +76,7 @@ pub mod read_config_json {
     pub fn archivo_config()
     -> std::result::Result<(Vec<Aristas>, Vec<Nodos>), Box<dyn std::error::Error>> {
         let fileConfig =
-            File::open("/home/eduardx_2/Documentos/Reding/redingrs/src/modules/escolar.json")?;
+            File::open("/Reding/redingrs/src/modules/escolar.json")?;
         let readerArchive = BufReader::new(fileConfig);
         let data_json: Data = serde_json::from_reader(readerArchive)?;
         let arista: Vec<Aristas> = data_json.aristas.into_iter().collect();
